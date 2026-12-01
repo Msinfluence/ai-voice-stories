@@ -1,0 +1,263 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><style>body{margin:0}</style></head><body>
+<title>Stickman Channel Plan</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700&family=Atkinson+Hyperlegible:wght@400;700&family=JetBrains+Mono:wght@400;700&display=swap">
+<style>
+/* Layout: one reading column on a night-shift ground; the lamp amber is the only loud colour, HUD-style mono labels carry the data. */
+:root{
+  color-scheme:dark;
+  --night:#15172b; --panel:#1e2140; --line:#34385f;
+  --paper:#ece7da; --dim:#a9a8bf;
+  --lamp:#f6b93b; --teal:#4fb3a5; --red:#e2725b;
+  --display:"Bricolage Grotesque","Trebuchet MS",sans-serif;
+  --body:"Atkinson Hyperlegible",Verdana,sans-serif;
+  --mono:"JetBrains Mono",Consolas,monospace;
+}
+body{background:var(--night);color:var(--paper);font:16px/1.6 var(--body);}
+.wrap{max-width:860px;margin:0 auto;padding-block:40px 72px;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px));display:flex;flex-direction:column;gap:56px}
+h1,h2,h3{font-family:var(--display);text-wrap:balance;margin:0;line-height:1.15}
+h1{font-size:clamp(2rem,6vw,3.2rem);font-weight:700}
+h2{font-size:1.6rem;font-weight:700}
+h3{font-size:1.05rem;font-weight:500;color:var(--lamp)}
+p{margin:0;max-width:66ch}
+section{display:flex;flex-direction:column;gap:18px}
+.hud{font:700 .72rem/1 var(--mono);letter-spacing:.12em;text-transform:uppercase;color:var(--lamp)}
+.lede{font-size:1.1rem;color:var(--paper)}
+.dim{color:var(--dim)}
+.grid{display:grid;gap:16px;grid-template-columns:repeat(auto-fit,minmax(230px,1fr))}
+.grid>*{min-width:0}
+.stat{border-top:2px solid var(--lamp);padding-top:10px}
+.stat b{display:block;font:700 1.7rem/1.1 var(--display);font-variant-numeric:tabular-nums}
+.stat span{color:var(--dim);font-size:.9rem}
+.panel{background:var(--panel);border-radius:6px;padding:18px;display:flex;flex-direction:column;gap:10px}
+ul{margin:0;padding-left:1.1em;display:flex;flex-direction:column;gap:6px;max-width:66ch}
+blockquote{margin:0;padding-left:14px;border-left:2px solid var(--teal);color:var(--paper);font-style:italic;max-width:62ch}
+blockquote small{display:block;font:400 .75rem var(--mono);color:var(--dim);font-style:normal;margin-top:4px}
+.scroll{overflow-x:auto}
+table{border-collapse:collapse;width:100%;font-size:.92rem;min-width:560px}
+th{font:700 .7rem var(--mono);letter-spacing:.1em;text-transform:uppercase;color:var(--dim);text-align:left;padding:8px 10px;border-bottom:1px solid var(--line)}
+td{padding:10px;border-bottom:1px solid var(--line);vertical-align:top;font-variant-numeric:tabular-nums}
+.tag{font:700 .68rem var(--mono);letter-spacing:.08em;text-transform:uppercase;padding:3px 7px;border-radius:3px;white-space:nowrap}
+.go{background:var(--teal);color:var(--night)} .warn{background:var(--lamp);color:var(--night)} .no{background:var(--red);color:var(--night)}
+.sheet{display:grid;gap:20px;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);align-items:start}
+@media(max-width:680px){.sheet{grid-template-columns:1fr}}
+svg{max-width:100%;height:auto;display:block}
+.timeline{display:grid;grid-template-columns:auto 1fr;gap:10px 16px}
+.timeline dt{font:700 .8rem var(--mono);color:var(--lamp);white-space:nowrap;padding-top:3px}
+.timeline dd{margin:0;max-width:60ch}
+pre{margin:0;background:#0f1122;border:1px solid var(--line);border-radius:6px;padding:14px;font:400 .8rem/1.55 var(--mono);white-space:pre-wrap;color:var(--paper)}
+</style>
+
+<div class="wrap">
+
+<header style="display:flex;flex-direction:column;gap:16px">
+  <span class="hud">Day 0 · 1 Dec 2026 · Battery 100%</span>
+  <h1>A narrated stickman horror channel, built to monetise before 1 February</h1>
+  <p class="lede">Copy the craft of Nobody Gets In, not its zombies. The zombie "30 days trapped" format peaked in October and is full of clones. Rules horror and non-zombie confinement stories have higher estimated ad rates and far fewer channels.</p>
+  <div class="grid">
+    <div class="stat"><b>~60 days</b><span>until the watch-hour bar is reported to double from 4,000 to 8,000</span></div>
+    <div class="stat"><b>50–60K views</b><span>roughly what 4,000 watch hours takes at 4–5 minutes watched per view</span></div>
+    <div class="stat"><b>700K–1M / month</b><span>views needed for $100 a day at an estimated $3–4.40 RPM</span></div>
+  </div>
+</header>
+
+<section>
+  <span class="hud">01 · What the two channels do</span>
+  <h2>How their stories open, hold and end</h2>
+  <div class="grid">
+    <div class="panel">
+      <h3>Nobody Gets In (61 days old, 13.4M views)</h3>
+      <ul>
+        <li>Second person, present tense, short sentences, 150–185 words a minute.</li>
+        <li>No intro. An impossible premise in one or two lines, then an exact clock time, a broken routine and a threat inside 15 seconds.</li>
+        <li>A one-line sting every 25–40 seconds, a new "On day N" beat every 30–50, a major escalation every 90–120.</li>
+        <li>"First problem, second problem…" Each fix causes the next problem. A human antagonist arrives in act three.</li>
+        <li>Ends on an aphorism or a one-line cliffhanger. No spoken call to action.</li>
+      </ul>
+    </div>
+    <div class="panel">
+      <h3>Alan Becker (19 years, 10B views)</h3>
+      <ul>
+        <li>No dialogue. A character with a visible want or prop in the first 5 seconds; four of six videos have no title card.</li>
+        <li>The interruption lands at 15–45 seconds.</li>
+        <li>One new tool, enemy or character every 10–20 seconds.</li>
+        <li>A low point at 80–90%, a reversal through an established rule, then a small comic tag.</li>
+        <li>Identical bodies, one flat colour and one trait per character. Viewers list the traits unprompted.</li>
+      </ul>
+    </div>
+  </div>
+  <h3>Three openings, quoted</h3>
+  <blockquote>"Automatic doors open for anything that walks up to them. They do not check for a pulse. It is 2:14 in the morning."<small>30 Days Locked Inside a Supermarket · 4.9M</small></blockquote>
+  <blockquote>"Your detention just got longer. 30 days longer. It's 3:40 and you're the last student at Lincoln High."<small>Stay in Your Room, Room 214 · 2.8M</small></blockquote>
+  <blockquote>"Your boss just clocked in. She died 3 weeks ago."<small>My Dead Boss Still Clocks In Every Night · 730K</small></blockquote>
+  <h3>Rehook lines, quoted</h3>
+  <ul>
+    <li>"It is the last voice you will hear for 14 days." (0:49)</li>
+    <li>"Here is the thing nobody tells you about the dead. They don't hunt. They repeat." (3:56)</li>
+    <li>"The dead do not knock." (7:02)</li>
+    <li>"She wasn't checking that you were alive. She was checking where you were." (8:19)</li>
+  </ul>
+</section>
+
+<section>
+  <span class="hud">02 · Comments</span>
+  <h2>What viewers love, like and hate</h2>
+  <div class="grid">
+    <div class="panel"><h3>Love</h3>
+      <ul>
+        <li>A monster with a name and a routine. "Dana still working even after she became a zombie" (1.3K likes).</li>
+        <li>Betrayals they half saw coming. "I knew she was suspicious from the start!!" (1.2K).</li>
+        <li>Deadpan pet lines. "'Meatball – the cat – says nothing.' I'm crying" (456).</li>
+        <li>On Alan Becker: friendship and personality (about 25% of top comments) and rules that are never broken.</li>
+      </ul></div>
+    <div class="panel"><h3>Like</h3>
+      <ul>
+        <li>Real survival facts. "I love how useful info is included like Carbon Monoxide poisoning" (640).</li>
+        <li>Not feeling mass-produced. "With the recent surge of AI generated zombie story channels, this one stood out" (957).</li>
+        <li>Small details to find and timestamp.</li>
+      </ul></div>
+    <div class="panel"><h3>Hate</h3>
+      <ul>
+        <li>Plot holes and realism, about 20% of top comments. "It wouldnt be this easy, all survivors would rush a place like this" (3.2K, the top comment).</li>
+        <li>Counting errors. "3 seats to bring them… but two seats to get them out?" (311).</li>
+        <li>Animation glitches. "HOW LONG IS THAT JANOTORS ARM!" (345).</li>
+        <li>No complaints about voice, pacing or AI in the sample.</li>
+      </ul></div>
+  </div>
+  <p><b>They ask for:</b> a revenge arc (862 likes), a prison, a museum or library, an office, a hotel, space, and the next part.</p>
+</section>
+
+<section>
+  <span class="hud">03 · Market</span>
+  <h2>Where the room is</h2>
+  <div class="scroll"><table>
+    <tr><th>Sub-niche</th><th>Est. RPM</th><th>State</th><th>Evidence</th></tr>
+    <tr><td>Rules horror: "If your X ever does Y… don't Z"</td><td>$4.75–5.75</td><td><span class="tag go">Open</span></td><td>Two main channels. Lullorin: 9.95M views from 27 videos since 18 Oct.</td></tr>
+    <tr><td>Non-zombie disaster or bunker, "1 year"</td><td>$3.70–5</td><td><span class="tag go">Open</span></td><td>Mr. DoomStick: two hits (699K, 566K) from 8 videos.</td></tr>
+    <tr><td>Survival-logic explainers</td><td>about $5</td><td><span class="tag go">Open</span></td><td>"The Safest Floor in a Zombie Apocalypse": 930K on a 2.1K-subscriber channel.</td></tr>
+    <tr><td>Zombie "X days trapped in a place"</td><td>$2.50–5</td><td><span class="tag warn">Saturated</span></td><td>Hits cluster 6 Oct–6 Nov. About 31 clones since September; only 6–7 passed 1M views.</td></tr>
+    <tr><td>Stickman "what if"</td><td>$1.50–2.20</td><td><span class="tag no">Avoid</span></td><td>Crowded, younger audience, highest made-for-kids risk.</td></tr>
+    <tr><td>Shorts</td><td>$0.16</td><td><span class="tag no">Avoid</span></td><td>Nobody Gets In has 3, at 29–35K views each.</td></tr>
+  </table></div>
+  <p class="dim">RPM and revenue are NexLev estimates, not AdSense data. Nobody Gets In itself has decayed from 1.14M views on its peak day to about 70–150K a day; its recent uploads get 14–58K, and two videos carry about 58% of its views.</p>
+</section>
+
+<section>
+  <span class="hud">04 · The character</span>
+  <h2>Flick, the one with the headlamp</h2>
+  <div class="sheet">
+    <svg viewBox="0 0 420 330" role="img" aria-label="Character sheet: a stick figure with a teal headlamp strap and amber lamp, shown calm and frightened, with a small tortoise">
+      <rect x="0" y="0" width="420" height="330" rx="6" fill="#1e2140"/>
+      <polygon points="118,84 300,30 300,150" fill="#f6b93b" opacity=".16"/>
+      <!-- calm -->
+      <g stroke="#0d0e1a" stroke-linecap="round" fill="none">
+        <path d="M100 128 L100 205 M100 205 L82 262 M100 205 L118 262 M92 150 L70 190 M108 150 L132 186" stroke-width="5"/>
+        <path d="M84 140 L116 140 L124 206 L76 206 Z" fill="#4a5a8c" stroke-width="4"/>
+        <circle cx="100" cy="96" r="34" fill="#ece7da" stroke-width="7"/>
+        <path d="M67 84 Q100 72 133 84" stroke="#4fb3a5" stroke-width="9"/>
+        <circle cx="112" cy="80" r="9" fill="#f6b93b" stroke-width="4"/>
+      </g>
+      <circle cx="92" cy="102" r="4" fill="#0d0e1a"/><circle cx="114" cy="102" r="4" fill="#0d0e1a"/>
+      <path d="M97 116 L109 116" stroke="#0d0e1a" stroke-width="3" stroke-linecap="round"/>
+      <!-- tortoise in pocket -->
+      <ellipse cx="112" cy="196" rx="9" ry="6" fill="#6f8f4e" stroke="#0d0e1a" stroke-width="3"/>
+      <circle cx="122" cy="193" r="3.5" fill="#9bb56f" stroke="#0d0e1a" stroke-width="2"/>
+      <!-- frightened -->
+      <g stroke="#0d0e1a" stroke-linecap="round" fill="none">
+        <path d="M310 128 L310 205 M310 205 L296 262 M310 205 L330 260 M302 150 L278 132 M318 150 L344 134" stroke-width="5"/>
+        <path d="M294 140 L326 140 L334 206 L286 206 Z" fill="#4a5a8c" stroke-width="4"/>
+        <circle cx="310" cy="96" r="34" fill="#ece7da" stroke-width="7"/>
+        <path d="M277 84 Q310 72 343 84" stroke="#4fb3a5" stroke-width="9"/>
+        <circle cx="322" cy="80" r="9" fill="#7a6a3a" stroke-width="4"/>
+        <path d="M336 66 L346 58 M338 80 L350 80 M334 94 L344 102" stroke="#f6b93b" stroke-width="3"/>
+      </g>
+      <circle cx="302" cy="102" r="5" fill="#0d0e1a"/><circle cx="324" cy="102" r="5" fill="#0d0e1a"/>
+      <circle cx="313" cy="118" r="4" fill="none" stroke="#0d0e1a" stroke-width="3"/>
+      <ellipse cx="322" cy="197" rx="9" ry="6" fill="#6f8f4e" stroke="#0d0e1a" stroke-width="3"/>
+      <text x="100" y="296" text-anchor="middle" font-family="JetBrains Mono,monospace" font-size="12" fill="#a9a8bf">CALM · LAMP ON</text>
+      <text x="310" y="296" text-anchor="middle" font-family="JetBrains Mono,monospace" font-size="12" fill="#a9a8bf">LAMP FLICKERS</text>
+      <text x="310" y="314" text-anchor="middle" font-family="JetBrains Mono,monospace" font-size="11" fill="#a9a8bf">tortoise hides</text>
+    </svg>
+    <div style="display:flex;flex-direction:column;gap:12px">
+      <p>The hero is "you", so he never needs a voice. He is recognised by one object: a teal headlamp strap with an amber lamp. Clothes change with the setting; the lamp never does.</p>
+      <h3>Three rules that never break</h3>
+      <ul>
+        <li>The lamp flickers when something that should not be there is close.</li>
+        <li>The battery only goes down. It sits in the corner of every frame, next to the day and the clock.</li>
+        <li>Monday, the tortoise in his pocket, pulls her head in a few seconds before the viewer sees why.</li>
+      </ul>
+      <p class="dim">Why this works: the lamp gives every thumbnail a cone of light, the battery is a built-in countdown, and the tortoise is a detail for commenters to timestamp. It is deliberately not a red cap.</p>
+    </div>
+  </div>
+  <h3>Locked description for image tools</h3>
+  <pre>a hand-drawn stickman — perfectly round off-white head with a thick dark slightly wobbly outline, two solid black dot eyes, a tiny dash mouth, no nose, thin single-stroke black limbs with no hands, a flat-colour hoodie shape over the stick torso, wearing a teal elastic headlamp strap with a small round amber lamp on the forehead (his signature), a small green tortoise peeking from the hoodie pocket</pre>
+  <p class="dim">Paste it word for word every time. A rigged vector puppet keeps him more consistent than image generation; Nobody Gets In appears to use a rig, with crisp text and no morphing between shots.</p>
+</section>
+
+<section>
+  <span class="hud">05 · Script template</span>
+  <h2>One 9–11 minute episode, about 1,500–1,800 words</h2>
+  <dl class="timeline">
+    <dt>0:00–0:15</dt><dd>A paradox in two short sentences, in "you" form. Then an exact time, a place, a routine that just broke. No intro, no channel name.</dd>
+    <dt>0:15–0:45</dt><dd>The rule, spoken by someone with authority, and tested straight away. State the number that defines the episode (30 nights, 11% battery).</dd>
+    <dt>0:45–3:00</dt><dd>"First problem." A practical fix using one real fact. The fix causes the second problem. A sting line every 25–40 seconds.</dd>
+    <dt>3:00–5:30</dt><dd>The reveal about how the threat behaves. Give the threat a name and a routine. Plant one detail that pays off later.</dd>
+    <dt>5:30–8:00</dt><dd>A living person arrives and is worse than the threat. The first rule gets amended or broken.</dd>
+    <dt>8:00–end</dt><dd>Low point, then a reversal that uses a rule already shown. Close with an inventory list and one aphorism, or a single cliffhanger line. End card asks a question.</dd>
+  </dl>
+  <p><b>Before recording, check for the three things viewers punish:</b> numbers that don't add up, an obvious exit nobody uses, and why other survivors haven't arrived.</p>
+</section>
+
+<section>
+  <span class="hud">06 · Video slate</span>
+  <h2>Twelve videos to make first</h2>
+  <div class="scroll"><table>
+    <tr><th>#</th><th>Title</th><th>Type</th><th>Opening line</th></tr>
+    <tr><td>1</td><td>If Your Smoke Alarm Chirps at 3:07 Every Night… Don't Change the Battery</td><td>Rules</td><td>"Your smoke alarm is not low on battery. It is counting."</td></tr>
+    <tr><td>2</td><td>The Power Never Came Back: 100 Days on the 9th Floor</td><td>Confined</td><td>"The elevator stopped between 8 and 9. Somebody is still pressing the button."</td></tr>
+    <tr><td>3</td><td>The Safest Room in Your House If the Power Never Comes Back</td><td>Logic</td><td>"It is not the basement. The basement is where you run out of air."</td></tr>
+    <tr><td>4</td><td>If the Night Bus Stops Where There Is No Stop… Stay in Your Seat</td><td>Rules</td><td>"The 2:40 bus has eleven stops. Tonight it makes twelve."</td></tr>
+    <tr><td>5</td><td>30 Nights Locked Inside a Museum. Something Rearranges the Exhibits.</td><td>Confined</td><td>"You are the night guard. You counted 214 exhibits at closing. There are 215."</td></tr>
+    <tr><td>6</td><td>It Snowed for 60 Days. I Was Working at a Gas Station.</td><td>Confined</td><td>"Pump four is running. Nobody has driven in for nine days."</td></tr>
+    <tr><td>7</td><td>If Your Neighbour Returns Something You Never Lent… Don't Take It</td><td>Rules</td><td>"She is holding your spare key. You never made a spare key."</td></tr>
+    <tr><td>8</td><td>Night Guard at a Self-Storage: Unit 114 Opens From the Inside</td><td>Confined</td><td>"Unit 114 is paid up until 2031. The rent arrives in cash, under the door."</td></tr>
+    <tr><td>9</td><td>Which Building Keeps You Alive Longest? Seven Ranked</td><td>Logic</td><td>"Everyone picks the supermarket. Everyone. That is the problem with it."</td></tr>
+    <tr><td>10</td><td>30 Days in a Prison After the Guards Stopped Coming</td><td>Confined</td><td>"Breakfast is at 6:00. It is 9:15. Nobody has unlocked anything."</td></tr>
+    <tr><td>11</td><td>If the Elevator Opens on a Floor Your Building Doesn't Have… Don't Look Up</td><td>Rules</td><td>"Your building has twelve floors. The display says thirteen."</td></tr>
+    <tr><td>12</td><td>Part 2 of whichever of 1–11 passes 100K, then a "full movie" once it has five parts</td><td>Serial</td><td>Open exactly where the last one ended.</td></tr>
+  </table></div>
+  <p class="dim">Museum and prison are settings viewers asked for in the comments. Serial parts lose audience fast on Nobody Gets In (Part 2 at about a quarter of Part 1, Part 6 under 2%), so only extend a story that has already hit.</p>
+</section>
+
+<section>
+  <span class="hud">07 · Plan and maths</span>
+  <h2>Sixty days</h2>
+  <dl class="timeline">
+    <dt>Week 1</dt><dd>Build the puppet, the HUD, the caption style and the voice. Publish videos 1, 2 and 3: one from each open sub-niche.</dd>
+    <dt>Weeks 2–3</dt><dd>Four to five videos a week, 9–11 minutes each. Watch which type gets clicked and watched longest.</dd>
+    <dt>Weeks 4–6</dt><dd>Put two thirds of uploads into the winning type. Start a serial on the first video past 100K. Apply to the Partner Program the day both thresholds are met.</dd>
+    <dt>Weeks 7–8</dt><dd>First "full movie" compilation. Test a Spanish version of the best video; Spanish and French ports are working with less competition.</dd>
+  </dl>
+  <div class="grid">
+    <div class="panel"><h3>To get monetised</h3><p>1,000 subscribers and 4,000 watch hours. One video past about 100K views usually delivers both. Three channels started 13–16 October already have it, so 4–6 weeks is possible.</p></div>
+    <div class="panel"><h3>To earn $100 a day</h3><p>About 550K views a month at a $5.50 RPM, 700K at $4.30, 970K at $3.10. A typical new-channel video gets 5–12K, so this needs hits. Expect lumpy income.</p></div>
+  </div>
+</section>
+
+<section>
+  <span class="hud">08 · Risks and limits</span>
+  <h2>What could stop this</h2>
+  <ul>
+    <li><b>Most channels in this wave fail.</b> Of about 31 lookalikes since September, most have under 50K total views. Nothing here guarantees a hit.</li>
+    <li><b>Mass-produced content policy.</b> Templated daily AI uploads are what YouTube targets, and most clones remain unmonetised. Each script needs its own idea and a human edit.</li>
+    <li><b>Made for kids.</b> Keep it clearly adult horror and mark it "not made for kids". Nobody Gets In's audience is 79% aged 25 or over.</li>
+    <li><b>The trend is cooling.</b> Few breakouts are dated after 10 November.</li>
+    <li><b>The 1 February change</b> comes from press reports of YouTube's announcement; check YouTube's own help page before relying on the date.</li>
+  </ul>
+  <p class="dim">Limits of this research: videos were sampled in segments and extracted frames, not watched in full frame by frame. Audio was assessed on one Nobody Gets In video only, and whether its narrator is human or synthetic is unresolved. Comments are roughly 20–30 top comments per video, which skews positive, and were unavailable on Alan Becker's most-viewed video. No screenshots were received.</p>
+</section>
+
+</div>
+
+</body></html>
